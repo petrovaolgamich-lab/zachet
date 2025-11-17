@@ -1,0 +1,176 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: 1px;
+    align-items: center;
+}
+main{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 860px;
+    padding: 0px 20px;
+    justify-content: center;
+}
+.stroke{
+    display: flex;
+    gap: 40px;
+}
+.Logo{
+    padding-top: 4px;
+}
+.buttonHeader{
+    background-color: transparent;
+    padding: 7px 40px;
+    border-radius: 15px;
+    transition: 0.5s;
+    border: 2px solid gray;
+}
+.buttonHeader:hover{
+    background-color: rgb(121, 121, 121);
+    cursor: pointer;
+}
+.mainBox{
+    width: 50%;
+}
+.mainTextBold{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.rectangleLower{
+    width: 100%;
+    height: 400px;
+    background-color: gray;
+}
+.rectangleRight{
+    width: 500px;
+    height: 400px;
+    background-color: white;
+}
+.rightTop{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.sideBar{
+    width: 60px;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+.lines{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 20px;
+}
+.lines span{
+    width: 24px;
+    height: 3px;
+    background-color: rgb(90, 90, 90);
+    border-radius: 3px;
+}
+.social{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.inputMain{
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+.advanced{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0px;
+    color: gray;
+    font-weight: 600;
+}
+.searchButton{
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.5s;
+}
+.searchButton:hover{
+    background-color: rgb(121, 121, 121);
+    cursor: pointer;
+}
+.searchBox{
+    width: 25%;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white; 
+}
+.tabs{
+    gap: 20px;
+    display: flex;
+}
+.tab{
+    padding: 10px;
+    font-weight: 600;
+    color: gray;
+}
+.tab.active{
+    color: black;
+    border-bottom: 2px solid black;
+}
+.wrapper{
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    margin-left: 60px;
+}
+.leftTop{
+    display: flex;
+    align-items: center;
+    gap: 50px; 
+}
+.bottom{
+    background-color: black;
+    margin-left: 60px;
+}
+.LowerText{
+    color: white;
+    text-align: center;
+    padding: 70px 0px;
+}
+.sponsors{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-bottom: 70px;
+}
